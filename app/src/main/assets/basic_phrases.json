@@ -1,0 +1,18 @@
+{
+  "key": "basic_phrases",
+  "title": "Basic Phrases",
+  "audio": { "it": "mini_it_master.mp3", "en": "mini_en_master.mp3" },
+  "defaults": { "frontMs": 1500, "backMs": 2500, "gapMs": 250 },
+  "pairs": [
+    {
+      "id": "0001",
+      "it": { "text": "Ciao.", "start": 0.052227, "end": 0.529731 },
+      "en": { "text": "Hello.", "start": 0.110001, "end": 0.555692 }
+    },
+    {
+      "id": "0002",
+      "it": { "text": "Buongiorno.", "start": 0.584445, "end": 1.387746 },
+      "en": { "text": "Good morning.", "start": 0.652417, "end": 1.245000 }
+    }
+  ]
+}
